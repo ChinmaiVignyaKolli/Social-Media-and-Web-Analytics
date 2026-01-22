@@ -1,0 +1,11 @@
+﻿TransactionID,Items Bought,,,
+1,Milk,Beer,Diapers,
+2,Bread,Butter,Milk,
+3,Milk,Diapers,Cookies,
+4,Bread,Butter,Cookies,
+5,Beer,Cookies,Diapers,
+6,Milk,Diapers,Bread,Butter
+7,Bread,Butter,Diapers,
+8,Beer,Diapers,,
+9,Milk,Diapers,Bread,Butter
+10,Beer,Cookies,,
